@@ -1,0 +1,104 @@
+{
+  "users": [
+    {
+      "id": "28efaab1-4540-4a22-a26e-812b77da124f",
+      "name": "Elena Rostova",
+      "email": "elena@vortex.io",
+      "password": "c72837d5360013bb33b47e3d603f403562ad73d769d4e2eed7108d35a2e9bc01",
+      "avatar": "https://api.dicebear.com/7.x/initials/svg?seed=ER"
+    },
+    {
+      "id": "2090d2e8-b248-45bb-880d-aaa704c7c83c",
+      "name": "Marcus Vance",
+      "email": "marcus@vortex.io",
+      "password": "84037e2828ebc96951694faeafe5724fd460a0045d3b4d00578997a03eb3720e",
+      "avatar": "https://api.dicebear.com/7.x/initials/svg?seed=MV"
+    },
+    {
+      "id": "99b16999-9f81-4104-973c-c1a27d89a505",
+      "name": "Jane Miller",
+      "email": "jane@vortex.io",
+      "password": "25bc2ebd0f5c891395eba459534106025cbe3f9a65c2db77ea2866daf3456caf",
+      "avatar": "https://api.dicebear.com/7.x/initials/svg?seed=JM"
+    },
+    {
+      "id": "f347a0ff-7337-4d10-a7db-4927250bdef4",
+      "name": "hemanth",
+      "email": "kondapallihemanth77@gmail.com",
+      "password": "fa7aeccefd03f182eee09b47678898fe19cd433aec6b491837d0923d041b5061",
+      "avatar": "https://api.dicebear.com/7.x/initials/svg?seed=H"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "Vortex Launch Campaign",
+      "description": "Coordination of UI templates, API infrastructure, testing pipelines, and assets deployment for Vortex platform.",
+      "createdAt": "2026-06-20T08:12:25.583Z"
+    },
+    {
+      "id": "proj-2-1781953101373",
+      "name": "detection",
+      "description": "detect the person in the place",
+      "createdAt": "2026-06-20T10:58:21.374Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "projectId": "proj-1",
+      "title": "Design Landing Page UI Mockups",
+      "description": "Create glassmorphic card patterns, layout schemes, and typography standards for the main marketing landing page.",
+      "status": "in_progress",
+      "priority": "High",
+      "assigneeId": "2090d2e8-b248-45bb-880d-aaa704c7c83c",
+      "assigneeName": "Marcus Vance",
+      "comments": [
+        {
+          "id": "comment-1",
+          "userId": "28efaab1-4540-4a22-a26e-812b77da124f",
+          "userName": "Elena Rostova",
+          "text": "Keep the header blur at 16px and use our neon purple gradient for primary buttons.",
+          "createdAt": "2026-06-20T07:12:25.583Z"
+        }
+      ],
+      "createdAt": "2026-06-20T04:12:25.583Z"
+    },
+    {
+      "id": "task-2",
+      "projectId": "proj-1",
+      "title": "Setup Node.js Express REST Endpoints",
+      "description": "Initialize server workspace, build DB connection abstraction, setup token verifier middlewares, and register routes.",
+      "status": "done",
+      "priority": "High",
+      "assigneeId": "99b16999-9f81-4104-973c-c1a27d89a505",
+      "assigneeName": "Jane Miller",
+      "comments": [],
+      "createdAt": "2026-06-20T00:12:25.583Z"
+    },
+    {
+      "id": "task-3",
+      "projectId": "proj-1",
+      "title": "Optimize SVG/PNG Media Assets",
+      "description": "Compress production images and configure responsive image sizes to guarantee optimal initial page loading speeds.",
+      "status": "todo",
+      "priority": "Medium",
+      "assigneeId": "28efaab1-4540-4a22-a26e-812b77da124f",
+      "assigneeName": "Elena Rostova",
+      "comments": [],
+      "createdAt": "2026-06-19T20:12:25.583Z"
+    },
+    {
+      "id": "task-4",
+      "projectId": "proj-1",
+      "title": "Build Mocha/Chai Unit Tests suite",
+      "description": "Write automated API verifiers for registration, login, card status shifts, and followers relationships.",
+      "status": "review",
+      "priority": "Low",
+      "assigneeId": "99b16999-9f81-4104-973c-c1a27d89a505",
+      "assigneeName": "Jane Miller",
+      "comments": [],
+      "createdAt": "2026-06-19T16:12:25.583Z"
+    }
+  ]
+}
